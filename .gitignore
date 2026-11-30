@@ -50,3 +50,4 @@ coverage.xml
 *.db-journal
 .threatlens-data/
 demo-artifacts/
+node_modules/

@@ -1,5 +1,9 @@
 # ThreatLens CLI
 
+**Try the evidence workflow:** install the package as documented, then run `python scripts/demo.py --output demo-artifacts` and open the generated incident HTML. Use a fresh output directory. This reproducible demonstration uses synthetic fixtures.
+
+The [validation record](docs/validation.md) distinguishes engineering checks from security effectiveness. Run `make check` and the benchmark before changing detector behavior. A versioned source checkout and a tested installed wheel are different deliverables; no PyPI publication is implied.
+
 ThreatLens detects behavioral anomalies that may indicate compromise, without requiring known malicious hashes, IP addresses, domains, or signatures. It combines **Isolation Forest, robust statistical deviation, and persistence across observation windows**, with separate trusted baselines for each device.
 
 This is a Python command-line application, not an Electron or Android application. Version 0.2 provides a working local and offline investigation workflow for the class problem statement. An alert is evidence to investigate, not proof of compromise.
